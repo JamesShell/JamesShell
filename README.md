@@ -2,7 +2,7 @@ hi! i’m abdelkader.
 
 I build web applications and interfaces. I got my start in Unity before moving over to web development, and I’ve been building for the web ever since.
 
-[[home]](https://ettouza.vercel.app) · [[studio]](https://etza.dev/) · [[email]](mailto:ettozany@gmail.com)
+[[studio]](https://etza.dev/) · [[email]](mailto:ettozany@gmail.com)
 
 <a href="https://ettouza.vercel.app">
   <img src="https://ettouza.vercel.app/poxel-banner.svg" alt="Abdelkader's website banner" width="100%"/>
